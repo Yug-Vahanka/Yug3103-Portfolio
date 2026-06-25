@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yug Vahanka — AI/ML Engineer &amp; Data Scientist</title>
+
+  <!-- Social / OG -->
+  <meta property="og:title"       content="Yug Vahanka — AI/ML Engineer &amp; Data Scientist">
+  <meta property="og:description" content="Crafting intelligent systems at the intersection of Machine Learning, Deep Learning &amp; Data Science.">
+  <meta property="og:image"       content="assets/images/og-image.png"
+  <meta property="og:type" content="website">>
+  <meta name="theme-color"        content="#00d4ff">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+  <!-- External libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"    defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections/hero.css">
+  <link rel="stylesheet" href="assets/css/sections/about.css">
+  <link rel="stylesheet" href="assets/css/sections/skills.css">
+  <link rel="stylesheet" href="assets/css/sections/projects.css">
+  <link rel="stylesheet" href="assets/css/sections/experience.css">
+  <link rel="stylesheet" href="assets/css/sections/contact.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+<!-- ══════════════ PRELOADER ══════════════ -->
+<div id="preloader">
+  <div class="preloader-logo">YV</div>
+  <div class="preloader-bar-wrap">
+    <div class="preloader-bar" id="pbar"></div>
+  </div>
+  <div class="preloader-text" id="ptext">Initializing...</div>
+</div>
+
+<!-- ══════════════ SCROLL PROGRESS ══════════════ -->
+<div id="progress-bar"></div>
+
+<!-- ══════════════ BACKGROUND CANVAS ══════════════ -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ══════════════ MOBILE MENU ══════════════ -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close">✕</button>
+  <a href="#about"      onclick="closeMobileMenu()">About</a>
+  <a href="#skills"     onclick="closeMobileMenu()">Skills</a>
+  <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+  <a href="#projects"   onclick="closeMobileMenu()">Projects</a>
+  <a href="#certs"      onclick="closeMobileMenu()">Certs</a>
+  <a href="#contact"    onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav id="nav">
+  <div class="nav-logo" onclick="scrollTo({top:0,behavior:'smooth'})">// YV</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certs">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-toggle" id="nav-toggle">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <p class="hero-eyebrow">
+    <span class="eyebrow-dot"></span>
+    AI/ML Engineer · Data Scientist
+  </p>
+  <h1 class="hero-name">
+    <span class="word">Yug</span><br>
+    <span class="word">Vahanka</span>
+  </h1>
+  <p class="hero-role">
+    Crafting <span class="typed-wrap"><span id="typed"></span><span class="cursor"></span></span><br>
+    at the intersection of Machine Learning, Deep Learning &amp; Data Science
+  </p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn-primary">View Projects</a>
+    <a href="mailto:yugvahanka123@gmail.com" class="btn-ghost">Let's Connect</a>
+    <a href="assets/Yug_Vahanka_Resume.pdf" download="Yug_Vahanka_Resume.pdf" class="btn-download">
+      <span>⬇</span> Resume
+    </a>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    scroll
+  </div>
+</section>
+
+<!-- ══════════════ STATS ══════════════ -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num" data-target="98.4" data-suffix="%">0</div>
+    <div class="stat-label">ML Model Accuracy</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-target="4" data-suffix="">0</div>
+    <div class="stat-label">AI Projects Shipped</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-target="8.28" data-suffix="">0</div>
+    <div class="stat-label">CGPA / 10</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" data-target="2" data-suffix="">0</div>
+    <div class="stat-label">Industry Internships</div>
+  </div>
+</div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about">
+  <div class="about-left">
+    <p class="about-label">// 001 — About</p>
+    <h2 class="section-title">Building <span class="highlight">AI-Powered</span> Solutions for Real Impact</h2>
+    <p class="about-text">
+      I'm a IT student at Gyanmanjari Institute of Technology, Bhavnagar, with a deep passion for making machines think, learn, and adapt. From social engineering defense systems to multimodal AI food analyzers — I engineer end-to-end AI pipelines that solve real problems.
+    </p>
+    <p class="about-text">
+      Experienced across IBM (CSRBOX) and Geeky Bee AI internships, I bring practical skills in model development, deployment, and data-driven product engineering. I thrive at the boundary between research and production.
+    </p>
+    <p class="about-text">
+      Based in Dhandhuka, Ahmedabad, Gujarat — currently seeking full-time roles in Data Analytics, Data Science, or AI/ML Engineering.
+    </p>
+    <div class="cgpa-badge">
+      ★ CGPA: 8.28 &nbsp;·&nbsp; B.E. Information Technology &nbsp;·&nbsp; 2022–2026
+    </div>
+  </div>
+  <div class="neural-canvas-wrap">
+    <canvas id="neural-canvas"></canvas>
+    <div class="neural-label">Neural Network Visualisation</div>
+  </div>
+</section>
+
+<div class="glow-divider"></div>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section id="skills">
+  <div class="skills-header">
+    <p class="about-label" style="text-align:center">// 002 — Skills</p>
+    <h2 class="section-title">Full-Stack <span class="highlight">AI Toolkit</span></h2>
+  </div>
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <span class="skill-icon">🧠</span>
+      <div class="skill-category">Core AI/ML</div>
+      <div class="skill-title">Machine Learning &amp; Deep Learning</div>
+      <div class="skill-tags">
+        <span class="tag">TensorFlow</span><span class="tag">Keras</span>
+        <span class="tag">Scikit-learn</span><span class="tag">Random Forest</span>
+        <span class="tag">Naive Bayes</span><span class="tag">Ensemble Methods</span>
+        <span class="tag">Feature Engineering</span><span class="tag">Model Deployment</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🐍</span>
+      <div class="skill-category">Programming</div>
+      <div class="skill-title">Python &amp; JavaScript Ecosystem</div>
+      <div class="skill-tags">
+        <span class="tag">Python</span><span class="tag">JavaScript ES6+</span>
+        <span class="tag">Pandas</span><span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span><span class="tag">Seaborn</span>
+        <span class="tag">Pillow</span><span class="tag">ReportLab</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🚀</span>
+      <div class="skill-category">Backend &amp; APIs</div>
+      <div class="skill-title">Web &amp; API Engineering</div>
+      <div class="skill-tags">
+        <span class="tag">FastAPI</span><span class="tag">Flask</span>
+        <span class="tag">Node.js</span><span class="tag">Express.js</span>
+        <span class="tag">REST APIs</span><span class="tag">JWT Auth</span>
+        <span class="tag">bcrypt</span><span class="tag">Uvicorn</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🤖</span>
+      <div class="skill-category">Generative AI</div>
+      <div class="skill-title">LLMs &amp; Multimodal AI</div>
+      <div class="skill-tags">
+        <span class="tag">Google Gemini API</span><span class="tag">Vision AI</span>
+        <span class="tag">Multimodal AI</span><span class="tag">NLP Pipelines</span>
+        <span class="tag">TF-IDF</span><span class="tag">Tokenization</span>
+        <span class="tag">Generative AI</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">📊</span>
+      <div class="skill-category">Data Science</div>
+      <div class="skill-title">Analytics &amp; Visualisation</div>
+      <div class="skill-tags">
+        <span class="tag">Tableau</span><span class="tag">Power BI</span>
+        <span class="tag">EDA</span><span class="tag">Statistical Analysis</span>
+        <span class="tag">Data Cleaning</span><span class="tag">Excel</span>
+        <span class="tag">Google Colab</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🗄️</span>
+      <div class="skill-category">Databases &amp; Tools</div>
+      <div class="skill-title">Databases &amp; DevTools</div>
+      <div class="skill-tags">
+        <span class="tag">MongoDB</span><span class="tag">SQLite</span>
+        <span class="tag">SQL</span><span class="tag">Supabase</span>
+        <span class="tag">GitHub</span><span class="tag">Jupyter</span>
+        <span class="tag">Streamlit</span><span class="tag">VS Code</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="glow-divider"></div>
+
+<!-- ══════════════ EXPERIENCE ══════════════ -->
+<section id="experience">
+  <p class="about-label">// 003 — Experience</p>
+  <h2 class="section-title">Industry <span class="highlight">Internships</span></h2>
+  <div class="timeline">
+
+    <!-- Geeky Bee AI -->
+    <div class="timeline-item">
+      <div class="timeline-dot" style="background:var(--accent-cyan);box-shadow:0 0 18px rgba(0,212,255,0.7);"></div>
+      <div class="timeline-card">
+        <div class="timeline-meta">
+          <span style="color:var(--accent-cyan);">JAN 2026 — MAY 2026</span>
+          <span class="timeline-duration">5 months</span>
+        </div>
+        <div class="timeline-role">AI/ML Intern</div>
+        <div class="timeline-company">
+          Geeky Bee AI Pvt Ltd
+          <span class="company-badge">Pune, MH</span>
+        </div>
+        <ul class="timeline-bullets">
+          <li>Worked on real-world AI/ML tasks across diverse production datasets</li>
+          <li>Assisted in data preprocessing, model development, and systematic evaluation</li>
+          <li>Applied supervised &amp; unsupervised machine learning techniques to practical problem domains</li>
+          <li>Gained production-grade experience with Python-based ML workflows and deployment pipelines</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- IBM CSRBOX -->
+    <div class="timeline-item">
+      <div class="timeline-dot" style="background:var(--accent-violet);box-shadow:0 0 18px rgba(123,47,255,0.7);"></div>
+      <div class="timeline-card">
+        <div class="timeline-meta">
+          <span style="color:var(--accent-violet);">JULY 2025</span>
+          <span class="timeline-duration" style="border-color:rgba(123,47,255,0.25);color:#a78bfa;background:rgba(123,47,255,0.08);">1 month</span>
+        </div>
+        <div class="timeline-role">Data Science Intern</div>
+        <div class="timeline-company">
+          IBM via CSRBOX
+          <span class="company-badge">Ahmedabad, GJ</span>
+        </div>
+        <ul class="timeline-bullets">
+          <li>Worked with structured enterprise datasets to understand real-world data workflows</li>
+          <li>Performed EDA to surface actionable trends, patterns, and statistical insights</li>
+          <li>Created interactive Tableau dashboards for business stakeholders to enable data-driven decisions</li>
+          <li>Delivered presentations translating complex data findings into clear strategic recommendations</li>
+        </ul>
+        <a href="https://public.tableau.com/app/profile/yug.vahanka/viz/YugVahanka/Dashboard1"
+           target="_blank" class="timeline-link">View Tableau Dashboard →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="glow-divider"></div>
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<section id="projects">
+  <p class="about-label">// 004 — Projects</p>
+  <h2 class="section-title">Signature <span class="highlight">Builds</span></h2>
+  <div class="projects-grid">
+
+    <!-- AEGIS DEFEND -->
+    <div class="project-card" onmousemove="tiltCard(event,this)">
+      <div class="project-accent" style="background:linear-gradient(135deg,#7b2fff,#00d4ff);"></div>
+      <div class="project-emoji">🛡️</div>
+      <div class="project-badge">⚡ 98.4% Accuracy</div>
+      <div class="project-title">AEGIS DEFEND</div>
+      <p class="project-desc">AI Social Engineering Defence System — real-time threat classification across Email, SMS &amp; Chat with a fully browser-side ML stack. Custom weighted ensemble of Random Forest + Multinomial Naive Bayes, zero external dependencies, zero privacy leaks.</p>
+      <div class="project-tech">
+        <span class="tag">JavaScript ES6+</span><span class="tag">Node.js</span>
+        <span class="tag">Express.js</span><span class="tag">Random Forest</span>
+        <span class="tag">Naive Bayes</span><span class="tag">TF-IDF</span>
+        <span class="tag">MongoDB</span><span class="tag">Canvas API</span>
+      </div>
+      <a href="https://github.com/Yug-Vahanka/AEGIS-DEFEND" target="_blank" class="project-link">
+        View on GitHub →
+      </a>
+    </div>
+
+    <!-- AI FOOD ANALYZER -->
+    <div class="project-card" onmousemove="tiltCard(event,this)">
+      <div class="project-accent" style="background:linear-gradient(135deg,#00ff88,#00d4ff);"></div>
+      <div class="project-emoji">🥗</div>
+      <div class="project-badge">✦ Multimodal AI · Vision</div>
+      <div class="project-title">AI Food Analyzer</div>
+      <p class="project-desc">Full-stack nutrition analyzer using Gemini Vision API for image-based food identification. Tracks daily/weekly calorie intake, BMI, auto-generates PDF reports, and emails daily nutrition summaries. JWT-auth with bcrypt for secure multi-user access.</p>
+      <div class="project-tech">
+        <span class="tag">FastAPI</span><span class="tag">Streamlit</span>
+        <span class="tag">Gemini Vision</span><span class="tag">JWT Auth</span>
+        <span class="tag">SQLite</span><span class="tag">ReportLab</span>
+        <span class="tag">Pandas</span><span class="tag">bcrypt</span>
+      </div>
+      <a href="https://github.com/Yug-Vahanka/Ai-Food-Analyzer" target="_blank" class="project-link">
+        View on GitHub →
+      </a>
+    </div>
+
+    <!-- AI CHATBOT -->
+    <div class="project-card" onmousemove="tiltCard(event,this)">
+      <div class="project-accent" style="background:linear-gradient(135deg,#00d4ff,#7b2fff);"></div>
+      <div class="project-emoji">🤖</div>
+      <div class="project-badge">◈ Full-Stack AI App</div>
+      <div class="project-title">AI Chatbot + Analytics Dashboard</div>
+      <p class="project-desc">Web-based AI chatbot with secure user authentication (login/register via SQLite), real-time interactive chat interface, and a live analytics dashboard that monitors user interactions and performance metrics.</p>
+      <div class="project-tech">
+        <span class="tag">Python</span><span class="tag">Flask</span>
+        <span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span>
+        <span class="tag">Analytics</span><span class="tag">REST API</span>
+      </div>
+      <a href="https://github.com/Yug-Vahanka/Ai-chatbot" target="_blank" class="project-link">
+        View on GitHub →
+      </a>
+    </div>
+
+    <!-- TABLEAU DASHBOARD -->
+    <div class="project-card" onmousemove="tiltCard(event,this)">
+      <div class="project-accent" style="background:linear-gradient(135deg,#ff6b35,#ffcc00);"></div>
+      <div class="project-emoji">📊</div>
+      <div class="project-badge">◎ IBM / CSRBOX Internship</div>
+      <div class="project-title">Tableau Analytics Dashboard</div>
+      <p class="project-desc">Interactive Tableau dashboard built during IBM/CSRBOX internship. Structured real-world datasets into actionable business intelligence, surfacing key trends and data-driven insights for enterprise stakeholders via intuitive visual storytelling.</p>
+      <div class="project-tech">
+        <span class="tag">Tableau</span><span class="tag">EDA</span>
+        <span class="tag">Data Cleaning</span><span class="tag">Statistical Analysis</span>
+        <span class="tag">Data Storytelling</span>
+      </div>
+      <a href="https://public.tableau.com/app/profile/yug.vahanka/viz/YugVahanka/Dashboard1"
+         target="_blank" class="project-link">View on Tableau Public →</a>
+    </div>
+
+  </div>
+</section>
+
+<div class="glow-divider"></div>
+
+<!-- ══════════════ CERTIFICATIONS ══════════════ -->
+<section id="certs">
+  <p class="about-label">// 005 — Certifications</p>
+  <h2 class="section-title">Earned <span class="highlight">Credentials</span></h2>
+  <div class="certs-grid">
+
+    <div class="cert-card">
+      <div class="cert-icon">📜</div>
+      <div class="cert-info">
+        <div class="cert-title">Data Analytics Certification</div>
+        <div class="cert-org">CSRBOX (IBM Partnership)</div>
+        <div class="cert-date">July 2025</div>
+      </div>
+      <div class="cert-checkmark">✔</div>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-icon">🤖</div>
+      <div class="cert-info">
+        <div class="cert-title">AI/ML Intern Certification</div>
+        <div class="cert-org">Geeky Bee AI Pvt Ltd</div>
+        <div class="cert-date">January 2026 — May 2026</div>
+      </div>
+      <div class="cert-checkmark">✔</div>
+    </div>
+
+  </div>
+</section>
+
+<div class="glow-divider"></div>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="contact-ring"></div>
+  <div class="contact-ring-2"></div>
+  <p class="about-label" style="text-align:center;position:relative;z-index:1;">// 006 — Contact</p>
+  <h2 class="section-title" style="position:relative;z-index:1;">
+    Let's Build Something <span class="highlight">Remarkable</span>
+  </h2>
+  <p class="contact-subtitle">
+    I'm actively seeking full-time roles in Data Analytics, Data Science, or AI/ML Engineering.
+    Open to freelance collaborations and research opportunities too.
+  </p>
+  <div class="contact-links">
+    <a href="mailto:yugvahanka123@gmail.com" class="contact-chip">✉ yugvahanka123@gmail.com</a>
+    <a href="tel:+917984020480"              class="contact-chip">☏ +91 79840 20480</a>
+    <a href="https://www.linkedin.com/in/yug-vahanka-19166327a/" target="_blank" class="contact-chip">🔗 LinkedIn</a>
+    <a href="https://github.com/Yug-Vahanka" target="_blank"                    class="contact-chip">💻 GitHub</a>
+  </div>
+  <div class="contact-cta-wrap">
+    <a href="mailto:yugvahanka123@gmail.com" class="btn-primary"  style="font-size:0.9rem;">Hire Me →</a>
+    <a href="https://www.linkedin.com/in/yug-vahanka-19166327a/" target="_blank"
+       class="btn-ghost" style="font-size:0.9rem;">View LinkedIn</a>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="footer-copy">© 2025 Yug Vahanka. Engineered in Gujarat, India 🇮🇳</div>
+  <div class="footer-status">
+    <div class="status-dot"></div>
+    Open to opportunities
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<div id="back-to-top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<!-- ══════════════ JS ══════════════ -->
+<script src="assets/js/preloader.js"></script>
+<script src="assets/js/background.js" defer></script>
+<script src="assets/js/neural-canvas.js" defer></script>
+<script src="assets/js/typed.js"         defer></script>
+<script src="assets/js/animations.js"    defer></script>
+<script src="assets/js/counters.js"      defer></script>
+<script src="assets/js/scroll-reveal.js" defer></script>
+<script src="assets/js/tilt.js"          defer></script>
+<script src="assets/js/main.js"          defer></script>
+
+
+<!-- ══════════════ DATA LOADER (portfolio.json) ══════════════ -->
+<script src="assets/js/data-loader.js"></script>
+
+</body>
+</html>

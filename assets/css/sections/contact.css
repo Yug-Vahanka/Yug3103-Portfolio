@@ -1,0 +1,198 @@
+/* ── CERTIFICATIONS ── */
+#certs {
+  padding: 7rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.cert-card {
+  background: rgba(8,13,26,0.7);
+  border: 1px solid rgba(0,212,255,0.08);
+  border-radius: 14px;
+  padding: 1.5rem 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  transition: all 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+.cert-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,212,255,0.04), transparent);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.cert-card:hover {
+  border-color: rgba(0,212,255,0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cert-card:hover::after { opacity: 1; }
+
+.cert-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(0,212,255,0.4));
+}
+
+.cert-info { flex: 1; }
+
+.cert-title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.cert-org {
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+  font-family: 'Space Mono', monospace;
+}
+
+.cert-date {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.cert-checkmark {
+  font-size: 1.2rem;
+  color: var(--accent-green);
+  filter: drop-shadow(0 0 8px var(--accent-green));
+}
+
+/* ── CONTACT ── */
+#contact {
+  padding: 9rem 4rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.contact-ring {
+  position: absolute;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,212,255,0.05);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ringRotate 20s linear infinite;
+  pointer-events: none;
+}
+
+.contact-ring::after {
+  content: '';
+  position: absolute;
+  width: 8px; height: 8px;
+  background: var(--accent-cyan);
+  border-radius: 50%;
+  top: -4px; left: calc(50% - 4px);
+  box-shadow: 0 0 15px var(--accent-cyan);
+}
+
+.contact-ring-2 {
+  position: absolute;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  border: 1px solid rgba(123,47,255,0.04);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ringRotate 30s linear infinite reverse;
+  pointer-events: none;
+}
+
+.contact-subtitle {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  max-width: 580px;
+  margin: 1.5rem auto 3rem;
+  line-height: 1.8;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-links {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.02);
+  border-radius: 50px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: all 0.35s;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-chip::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,212,255,0.08), transparent);
+  opacity: 0;
+  transition: opacity 0.35s;
+  border-radius: 50px;
+}
+
+.contact-chip:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,212,255,0.1);
+}
+
+.contact-chip:hover::before { opacity: 1; }
+
+.contact-cta-wrap {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  #certs { padding: 5rem 1.5rem; }
+  .certs-grid { grid-template-columns: 1fr; }
+  #contact { padding: 5rem 1.5rem; }
+  .contact-ring, .contact-ring-2 { display: none; }
+}
+
+/* ── CERT VERIFY LINK ── */
+.cert-verify {
+  font-size: 1.1rem;
+  color: var(--accent-cyan);
+  text-decoration: none;
+  flex-shrink: 0;
+  opacity: 0.7;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.cert-verify:hover { opacity: 1; transform: scale(1.2); }

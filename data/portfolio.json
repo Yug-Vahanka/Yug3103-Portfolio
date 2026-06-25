@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "name": "Yug Vahanka",
+    "title": "AI/ML Engineer & Data Scientist",
+    "email": "yugvahanka123@gmail.com",
+    "phone": "+91 79840 20480",
+    "location": "Dhandhuka, Ahmedabad, Gujarat, India",
+    "github": "https://github.com/Yug-Vahanka",
+    "linkedin": "https://www.linkedin.com/in/yug-vahanka-19166327a/",
+    "cgpa": 8.28,
+    "degree": "B.E. Information Technology",
+    "college": "Gyanmanjari Institute of Technology, Bhavnagar",
+    "batch": "2022–Present"
+  },
+  "stats": [
+    {
+      "value": 98.4,
+      "suffix": "%",
+      "label": "ML Model Accuracy"
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "label": "AI Projects Shipped"
+    },
+    {
+      "value": 8.28,
+      "suffix": "",
+      "label": "CGPA / 10"
+    },
+    {
+      "value": 2,
+      "suffix": "",
+      "label": "Industry Internships"
+    }
+  ],
+  "skills": [
+    {
+      "icon": "🧠",
+      "category": "Core AI/ML",
+      "title": "Machine Learning & Deep Learning",
+      "tags": [
+        "TensorFlow",
+        "Keras",
+        "Scikit-learn",
+        "Random Forest",
+        "Naive Bayes",
+        "Ensemble Methods",
+        "Feature Engineering",
+        "Model Deployment"
+      ]
+    },
+    {
+      "icon": "🐍",
+      "category": "Programming",
+      "title": "Python & JavaScript Ecosystem",
+      "tags": [
+        "Python",
+        "JavaScript ES6+",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "Pillow",
+        "ReportLab"
+      ]
+    },
+    {
+      "icon": "🚀",
+      "category": "Backend & APIs",
+      "title": "Web & API Engineering",
+      "tags": [
+        "FastAPI",
+        "Flask",
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "JWT Auth",
+        "bcrypt",
+        "Uvicorn"
+      ]
+    },
+    {
+      "icon": "🤖",
+      "category": "Generative AI",
+      "title": "LLMs & Multimodal AI",
+      "tags": [
+        "Google Gemini API",
+        "Vision AI",
+        "Multimodal AI",
+        "NLP Pipelines",
+        "TF-IDF",
+        "Tokenization",
+        "Generative AI"
+      ]
+    },
+    {
+      "icon": "📊",
+      "category": "Data Science",
+      "title": "Analytics & Visualisation",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "EDA",
+        "Statistical Analysis",
+        "Data Cleaning",
+        "Excel",
+        "Google Colab"
+      ]
+    },
+    {
+      "icon": "🗄️",
+      "category": "Databases & Tools",
+      "title": "Databases & DevTools",
+      "tags": [
+        "MongoDB",
+        "SQLite",
+        "SQL",
+        "Supabase",
+        "GitHub",
+        "Jupyter",
+        "Streamlit",
+        "VS Code"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI/ML Intern",
+      "company": "Geeky Bee AI Pvt Ltd",
+      "location": "Pune, MH",
+      "period": "JAN 2026 — MAY 2026",
+      "duration": "5 months",
+      "color": "cyan",
+      "bullets": [
+        "Worked on real-world AI/ML tasks across diverse production datasets",
+        "Assisted in data preprocessing, model development, and systematic evaluation",
+        "Applied supervised & unsupervised machine learning techniques to practical problem domains",
+        "Gained production-grade experience with Python-based ML workflows and deployment pipelines"
+      ],
+      "link": null
+    },
+    {
+      "role": "Data Science Intern",
+      "company": "IBM via CSRBOX",
+      "location": "Ahmedabad, GJ",
+      "period": "JULY 2025",
+      "duration": "1 month",
+      "color": "violet",
+      "bullets": [
+        "Worked with structured enterprise datasets to understand real-world data workflows",
+        "Performed EDA to surface actionable trends, patterns, and statistical insights",
+        "Created interactive Tableau dashboards for business stakeholders to enable data-driven decisions",
+        "Delivered presentations translating complex data findings into clear strategic recommendations"
+      ],
+      "link": {
+        "label": "View Tableau Dashboard →",
+        "url": "https://public.tableau.com/app/profile/yug.vahanka/viz/YugVahanka/Dashboard1"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "emoji": "🛡️",
+      "badge": "⚡ 98.4% Accuracy",
+      "title": "AEGIS DEFEND",
+      "description": "AI Social Engineering Defence System — real-time threat classification across Email, SMS & Chat with a fully browser-side ML stack. Custom weighted ensemble of Random Forest + Multinomial Naive Bayes, zero external dependencies, zero privacy leaks.",
+      "accent": "linear-gradient(135deg, #7b2fff, #00d4ff)",
+      "tech": [
+        "JavaScript ES6+",
+        "Node.js",
+        "Express.js",
+        "Random Forest",
+        "Naive Bayes",
+        "TF-IDF",
+        "MongoDB",
+        "Canvas API"
+      ],
+      "link": "https://github.com/Yug-Vahanka/AEGIS-DEFEND"
+    },
+    {
+      "emoji": "🥗",
+      "badge": "✦ Multimodal AI · Vision",
+      "title": "AI Food Analyzer",
+      "description": "Full-stack nutrition analyzer using Gemini Vision API for image-based food identification. Tracks daily/weekly calorie intake, BMI, auto-generates PDF reports, and emails daily nutrition summaries. JWT-auth with bcrypt for secure multi-user access.",
+      "accent": "linear-gradient(135deg, #00ff88, #00d4ff)",
+      "tech": [
+        "FastAPI",
+        "Streamlit",
+        "Gemini Vision",
+        "JWT Auth",
+        "SQLite",
+        "ReportLab",
+        "Pandas",
+        "bcrypt"
+      ],
+      "link": "https://github.com/Yug-Vahanka/Ai-Food-Analyzer"
+    },
+    {
+      "emoji": "🤖",
+      "badge": "◈ Full-Stack AI App",
+      "title": "AI Chatbot + Analytics Dashboard",
+      "description": "Web-based AI chatbot with secure user authentication (login/register via SQLite), real-time interactive chat interface, and a live analytics dashboard that monitors user interactions and performance metrics.",
+      "accent": "linear-gradient(135deg, #00d4ff, #7b2fff)",
+      "tech": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "HTML/CSS/JS",
+        "Analytics",
+        "REST API"
+      ],
+      "link": "https://github.com/Yug-Vahanka/Ai-chatbot"
+    },
+    {
+      "emoji": "📊",
+      "badge": "◎ IBM / CSRBOX Internship",
+      "title": "Tableau Analytics Dashboard",
+      "description": "Interactive Tableau dashboard built during IBM/CSRBOX internship. Structured real-world datasets into actionable business intelligence, surfacing key trends and data-driven insights for enterprise stakeholders via intuitive visual storytelling.",
+      "accent": "linear-gradient(135deg, #ff6b35, #ffcc00)",
+      "tech": [
+        "Tableau",
+        "EDA",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Data Storytelling"
+      ],
+      "link": "https://public.tableau.com/app/profile/yug.vahanka/viz/YugVahanka/Dashboard1"
+    }
+  ],
+  "certifications": [
+    {
+      "icon": "📜",
+      "title": "Data Analytics Certification",
+      "org": "CSRBOX (IBM Partnership)",
+      "date": "July 2025",
+      "link": "https://public.tableau.com/app/profile/yug.vahanka/viz/YugVahanka/Dashboard1"
+    },
+    {
+      "icon": "🤖",
+      "title": "AI/ML Intern Certification",
+      "org": "Geeky Bee AI Pvt Ltd",
+      "date": "January 2026 — May 2026",
+      "link": null
+    }
+  ]
+}
